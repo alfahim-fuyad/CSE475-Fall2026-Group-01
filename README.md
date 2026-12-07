@@ -152,7 +152,7 @@ pip install -r requirements.txt
 
 Open `notebooks/cse475-fall2026-group01.ipynb` locally (a CUDA GPU is recommended), or run it on Kaggle:
 
-📓 **Public Kaggle Notebook:** *[Add the public Kaggle notebook URL here]*
+📓 **Public Kaggle Notebook:** *https://www.kaggle.com/code/toyaburrhaman/cse475-fall2026-group01*
 
 > The notebook saves checkpoints, tokenizers, training histories, loss curves, confusion matrices, and the comparison CSV to `/kaggle/working/bangladial_results`, and also creates a ZIP archive. Download it from the Kaggle **Output** panel after the run.
 
@@ -199,7 +199,7 @@ CSE475-Fall-2026-Group-01/
 
 | Student ID | Name | Contribution |
 |------------|------|--------------|
-| 2023-1-60-066 | **Md Al Fahim Fuyad** | Dataset loading, preprocessing, cleaning, splitting; GitHub repository management |
+| 2023-1-60-066 | **Md Al Fahim Fuyad** | Dataset loading, preprocessing, cleaning, splitting; GitHub repository management | Report |
 | 2023-1-60-065 | **Md Toyabur Rhaman** | mBERT implementation, training, hyperparameters, testing |
 | 2023-3-60-208 | **Sadat Samin Chowdhury Rafi** | BanglaBERT implementation, training, hyperparameters, testing |
 | 2023-3-60-105 | **AL Rafi** | Evaluation, metrics, confusion matrices, visualization, model comparison |
