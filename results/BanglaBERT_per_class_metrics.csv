@@ -1,15 +1,15 @@
 class,precision,recall,f1,support
-Barisal,0.82,0.85,0.84,607
-Chittagong,0.92,0.86,0.89,1295
-Kishoreganj,0.71,0.74,0.72,1281
-Mymensingh,0.71,0.79,0.74,464
-Narail,0.80,0.76,0.78,1153
-Narsingdi,0.63,0.56,0.59,853
-Noakhali,0.79,0.84,0.82,369
-Rajshahi,0.68,0.70,0.69,133
-Rangpur,0.74,0.73,0.74,874
-Standard_Bangla,0.80,0.91,0.85,658
-Sylhet,0.82,0.81,0.81,557
-Tangail,0.62,0.63,0.62,806
-macro avg,0.75,0.76,0.76,9050
-weighted avg,0.76,0.76,0.76,9050
+Barisal,0.78,0.83,0.81,607
+Chittagong,0.91,0.86,0.88,1295
+Kishoreganj,0.70,0.69,0.70,1281
+Mymensingh,0.69,0.78,0.73,464
+Narail,0.79,0.76,0.77,1153
+Narsingdi,0.57,0.54,0.56,853
+Noakhali,0.81,0.82,0.82,369
+Rajshahi,0.69,0.64,0.66,133
+Rangpur,0.72,0.72,0.72,874
+Standard_Bangla,0.77,0.92,0.84,658
+Sylhet,0.82,0.80,0.81,557
+Tangail,0.60,0.59,0.60,806
+macro avg,0.74,0.75,0.74,9050
+weighted avg,0.75,0.75,0.74,9050
