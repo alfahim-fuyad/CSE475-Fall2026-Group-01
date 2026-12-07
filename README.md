@@ -46,7 +46,7 @@ Both models are trained on the same split with identical hyperparameters and eva
 - [Results in Detail](#-results-in-detail)
 - [Workflow](#-workflow)
 - [Getting Started](#-getting-started)
-- [Repository Structure](#-repository-structure)
+- [Repository Structure](#️-repository-structure)
 - [Evaluation Metrics](#-evaluation-metrics)
 - [Team](#-team)
 - [Tech Stack](#-tech-stack)
@@ -116,7 +116,23 @@ Stratified sampling with random seed `42`.
 
 > ℹ️ Training time is the elapsed duration recorded by the notebook and may vary with the runtime environment.
 
-Confusion matrices and loss curves for each model are available in [`results/`](results/).
+### Confusion Matrices
+
+| mBERT | BanglaBERT |
+|:-----:|:----------:|
+| ![mBERT confusion matrix](results/mBERT_confusion_matrix.png) | ![BanglaBERT confusion matrix](results/BanglaBERT_confusion_matrix.png) |
+
+### Training / Validation Loss
+
+| mBERT | BanglaBERT |
+|:-----:|:----------:|
+| ![mBERT loss curve](results/mBERT_loss_curve.png) | ![BanglaBERT loss curve](results/BanglaBERT_loss_curve.png) |
+
+### Raw Result Files
+
+- [`model_comparison.csv`](results/model_comparison.csv) — side-by-side test metrics
+- [`mBERT_per_class_metrics.csv`](results/mBERT_per_class_metrics.csv) and [`BanglaBERT_per_class_metrics.csv`](results/BanglaBERT_per_class_metrics.csv) — per-dialect precision, recall, and F1
+- [`loss_per_epoch.csv`](results/loss_per_epoch.csv) — loss values per epoch
 
 ## 🔄 Workflow
 
@@ -130,7 +146,7 @@ flowchart LR
     F --> G[Fine-tune mBERT & BanglaBERT]
     G --> H[Predict on test set]
     H --> I[Metrics, confusion matrices, loss curves]
-    I --> J[Save models & histories]
+    I --> J[Save results]
 ```
 
 ## 🚀 Getting Started
@@ -138,8 +154,8 @@ flowchart LR
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/<your-username>/CSE475-Fall-2026-Group-01.git
-cd CSE475-Fall-2026-Group-01
+git clone https://github.com/<your-username>/CSE475_Fall2026_Group_01.git
+cd CSE475_Fall2026_Group_01
 ```
 
 **2. Install dependencies**
@@ -150,37 +166,39 @@ pip install -r requirements.txt
 
 **3. Run the notebook**
 
-Open `notebooks/cse475-fall2026-group01.ipynb` locally (a CUDA GPU is recommended), or run it on Kaggle:
+Open `notebooks/CSE475_Fall2026_Group_01.ipynb` locally (a CUDA GPU is recommended), or run it on Kaggle:
 
-📓 **Public Kaggle Notebook:** *https://www.kaggle.com/code/toyaburrhaman/cse475-fall2026-group01*
+📓 **Public Kaggle Notebook:** [https://www.kaggle.com/code/toyaburrhaman/cse475-fall2026-group01](https://www.kaggle.com/code/toyaburrhaman/cse475-fall2026-group01)
 
-> The notebook saves checkpoints, tokenizers, training histories, loss curves, confusion matrices, and the comparison CSV to `/kaggle/working/bangladial_results`, and also creates a ZIP archive. Download it from the Kaggle **Output** panel after the run.
+> The notebook saves checkpoints, tokenizers, training histories, loss curves, confusion matrices, and the comparison CSV to `/kaggle/working/bangladial_results`, and also creates a ZIP archive you can download from the Kaggle **Output** panel.
+>
+> The large model checkpoints and tokenizers are **not included in this repository**. Only the plots and CSV results are in [`results/`](results/).
 
 ## 🗂️ Repository Structure
 
 ```text
-CSE475-Fall-2026-Group-01/
+CSE475_Fall2026_Group_01/
 ├── README.md
 ├── requirements.txt
 ├── notebooks/
-│   └── cse475-fall2026-group01.ipynb
+│   ├── CSE475_Fall2026_Group_01.ipynb
+│   └── CSE475_Fall2026_Group_01.pdf           # PDF export of the notebook
 ├── report/
-│   └── CSE475-Fall-2026-Group-01-Report.pdf
-└── results/
-    ├── model_comparison.csv
-    ├── mBERT/
-    │   ├── (model files and tokenizer)
-    │   ├── mBERT_confusion_matrix.png
-    │   ├── mBERT_loss_curve.png
-    │   └── mBERT_training_history.csv
-    └── BanglaBERT/
-        ├── (model files and tokenizer)
-        ├── BanglaBERT_confusion_matrix.png
-        ├── BanglaBERT_loss_curve.png
-        └── BanglaBERT_training_history.csv
+│   └── CSE475_Fall2026_Group_01_Report.pdf
+├── results/
+│   ├── model_comparison.csv
+│   ├── loss_per_epoch.csv
+│   ├── mBERT_confusion_matrix.png
+│   ├── mBERT_loss_curve.png
+│   ├── mBERT_per_class_metrics.csv
+│   ├── BanglaBERT_confusion_matrix.png
+│   ├── BanglaBERT_loss_curve.png
+│   └── BanglaBERT_per_class_metrics.csv
+└── source/
+    └── CSE475_Fall2026_Group_01_Report.docx   # editable report source
 ```
 
-📄 **Full report:** [`report/CSE475-Fall-2026-Group-01-Report.pdf`](report/CSE475-Fall-2026-Group-01-Report.pdf) — covers motivation, preprocessing, methodology, results, error analysis, limitations, and references.
+📄 **Full report:** [`report/CSE475_Fall2026_Group_01_Report.pdf`](report/CSE475_Fall2026_Group_01_Report.pdf) — covers motivation, preprocessing, methodology, results, error analysis, limitations, and references.
 
 ## 📐 Evaluation Metrics
 
@@ -199,7 +217,7 @@ CSE475-Fall-2026-Group-01/
 
 | Student ID | Name | Contribution |
 |------------|------|--------------|
-| 2023-1-60-066 | **Md Al Fahim Fuyad** | Dataset loading, preprocessing, cleaning, splitting; GitHub repository management | Report |
+| 2023-1-60-066 | **Md Al Fahim Fuyad** | Dataset loading, preprocessing, cleaning, splitting; report; GitHub repository management |
 | 2023-1-60-065 | **Md Toyabur Rhaman** | mBERT implementation, training, hyperparameters, testing |
 | 2023-3-60-208 | **Sadat Samin Chowdhury Rafi** | BanglaBERT implementation, training, hyperparameters, testing |
 | 2023-3-60-105 | **AL Rafi** | Evaluation, metrics, confusion matrices, visualization, model comparison |
